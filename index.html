@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roadmap Belajar Cloud Computing AWS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-glow"></div>
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="brand-icon">☁</span>
+        <div>
+          <div class="brand-title">AWS Cloud Roadmap</div>
+          <div class="brand-sub">Panduan Belajar Cloud Computing</div>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="badge-lks">Cloud 2024</span>
+        <span class="badge-aws">Amazon Web Services</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">10 Tahap Pembelajaran</div>
+      <h1 class="hero-title">Kuasai Cloud.<br /><span>Dengan AWS.</span></h1>
+      <p class="hero-desc">
+        Roadmap belajar interaktif dari dasar jaringan hingga deployment cloud penuh.
+        Klik setiap tahap untuk melihat materi, penjelasan, dan sumber belajar.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num" id="totalStage">10</span><span class="stat-label">Tahap</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" id="totalTopic">0</span><span class="stat-label">Sub-Materi</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num">AWS</span><span class="stat-label">Platform</span></div>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="cloud-orbit">
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+        <div class="orbit-core">AWS</div>
+        <div class="orbit-dot dot-a">EC2</div>
+        <div class="orbit-dot dot-b">S3</div>
+        <div class="orbit-dot dot-c">RDS</div>
+        <div class="orbit-dot dot-d">IAM</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <main class="timeline-wrapper">
+    <div class="timeline-track">
+      <div class="timeline-line"></div>
+      <!-- Kartu timeline di-generate dari JavaScript -->
+      <div class="timeline-items" id="timelineContainer"></div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">☁ AWS Cloud Roadmap</div>
+      <p class="footer-note">
+        Roadmap belajar Cloud Computing berbasis Amazon Web Services.<br />
+        Cocok untuk pemula hingga yang ingin mendalami arsitektur cloud modern.
+      </p>
+      <div class="footer-tags">
+        <span>AWS</span><span>Cloud Computing</span><span>DevOps</span>
+        <span>Laravel</span><span>Docker</span><span>IAM</span><span>EC2</span><span>S3</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Tutup modal">✕</button>
+      <div class="modal-header">
+        <div class="modal-stage-badge" id="modalStageBadge"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-desc" id="modalDesc"></p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section-label">Sub-Materi</div>
+        <div class="accordion-list" id="accordionList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
